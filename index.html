@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Bros Cafe | Premium Fast Food & Vibes</title>
+    <meta name="description" content="Experience the best service and delicious pizza and burgers at High Bros Cafe, Dholpur. Your favorite spot for hygienic and colorful vibes.">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Styles (Placeholder, CSS handles simple fades) -->
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">HIGH BROS CAFE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div style="display: flex; gap: 15px; align-items: center;">
+            <button class="vibe-toggle" onclick="toggleVibe()">
+                <i id="vibe-icon" class="fas fa-moon"></i> 
+                <span id="vibe-text">Switch Vibe</span>
+            </button>
+            <a href="#contact" class="btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">Book Table</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-aos>Flavor That<br>Connects Folks</h1>
+            <p data-aos>Dholpur's most vibrant fast food destination. Premium taste, hygienic vibes, and unforgettable service for the "High" life.</p>
+            <div class="hero-actions" data-aos>
+                <a href="#menu" class="btn-primary">Explore Menu</a>
+                <a href="https://www.google.com/maps?q=High+Bros+Cafe+Dholpur" target="_blank" style="margin-left: 20px; text-decoration: underline; color: #fff;">Find Us On Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Row -->
+    <div style="padding: 0 8%;">
+        <div class="info-row" data-aos>
+            <div class="info-item">
+                <i class="fas fa-star" style="color: gold; margin-bottom: 10px;"></i>
+                <h4>4.4 Rating</h4>
+                <p>81+ Happy Customers</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-clock" style="color: var(--primary); margin-bottom: 10px;"></i>
+                <h4>Open Daily</h4>
+                <p>10:00 AM - 10:00 PM</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt" style="color: #ff4747; margin-bottom: 10px;"></i>
+                <h4>Dholpur, RJ</h4>
+                <p>Near R.H.B. Yojna</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-head" data-aos>
+            <h2>Vibe Check: High Bros</h2>
+            <p>We pride ourselves on creating a colorful, relaxing space where you can grab a quick bite or chill with friends. Best-in-class service meets hygienic food.</p>
+        </div>
+        
+        <div class="about-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+            <div class="about-img" data-aos>
+                <img src="vibe.png" alt="Cafe Ambience" style="width: 100%; border-radius: 30px; border: 1px solid var(--glass-border);">
+            </div>
+            <div class="about-text" data-aos>
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--primary);">More Than Just Food</h3>
+                <p style="margin-bottom: 20px; color: var(--text-muted);">From the moment you walk in, our staff ensures you feel at home. Our "Drive-through" and "No-contact delivery" options make sure you get your favorites whenever, however.</p>
+                <p style="color: var(--text-muted);">"Good tasty dishes, hygienic and colourful vibes" - that's our promise to you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="section-head" data-aos>
+            <h2>Our Specialties</h2>
+            <p>Handcrafted fast food made with fresh ingredients and a whole lot of love.</p>
+        </div>
+        
+        <div class="menu-grid">
+            <!-- Pizza -->
+            <div class="menu-card" data-aos>
+                <div class="menu-img"><img src="pizza.png" alt="Signature Pizza"></div>
+                <div class="menu-info">
+                    <h3>Classic Wood-Fired Pizza</h3>
+                    <p>Thin crust, loaded with premium mozzarella and fresh toppings. Highly recommended by our regulars.</p>
+                    <span class="price">₹249 onwards</span>
+                </div>
+            </div>
+            
+            <!-- Burgers -->
+            <div class="menu-card" data-aos>
+                <div class="menu-img"><img src="burger.png" alt="Juicy Burger"></div>
+                <div class="menu-info">
+                    <h3>The High Bro Burger</h3>
+                    <p>Double patty, secret sauce, and melted cheddar served with crispy fries. A true crowd favorite.</p>
+                    <span class="price">₹199 onwards</span>
+                </div>
+            </div>
+            
+            <!-- Beverages (Placeholder or generic since we only have 3 images, I'll reuse one or just show the 2) -->
+            <div class="menu-card" data-aos>
+                <div class="menu-img"><img src="hero.png" alt="Sides & Vibes"></div>
+                <div class="menu-info">
+                    <h3>Sides & Sips</h3>
+                    <p>Refreshing coolers and crispy sides to complete your meal. Perfectly paired for your evening chill.</p>
+                    <span class="price">₹99 onwards</span>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 50px;" data-aos>
+            <button class="btn-primary view-full-menu-btn" onclick="openMenuModal()">View Full Menu</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="section-head" data-aos>
+            <h2>Step Inside</h2>
+            <p>A peek into the vibrant and cozy atmosphere of High Bros Cafe. Perfect for hangouts, work, or quick bites.</p>
+        </div>
+        <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            <div class="gallery-item" data-aos><img src="hero.png" alt="Exterior" style="width:100%; height:300px; object-fit:cover; border-radius:20px;"></div>
+            <div class="gallery-item" data-aos><img src="vibe.png" alt="Interior" style="width:100%; height:300px; object-fit:cover; border-radius:20px;"></div>
+            <div class="gallery-item" data-aos><img src="vibe_2.png" alt="Wide Interior" style="width:100%; height:300px; object-fit:cover; border-radius:20px;"></div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" style="background-color: var(--bg-alt);">
+        <div class="section-head" data-aos>
+            <h2>What Our Bros Say</h2>
+            <p>Straight from our customers' hearts. Real reviews, real love.</p>
+        </div>
+        
+        <div class="reviews-container">
+            <div class="review-card" data-aos>
+                <i class="fas fa-quote-left"></i>
+                <p class="review-content">"Best service ever and staff behaviour so good 😊 And services are so good. I recommend to everyone to visit here 😉"</p>
+                <div class="reviewer">
+                    <div class="reviewer-name">Hitesh Lodhi Max</div>
+                    <div class="reviewer-stars">★★★★★</div>
+                </div>
+            </div>
+            
+            <div class="review-card" data-aos>
+                <i class="fas fa-quote-left"></i>
+                <p class="review-content">"Good tasty dishes hygienic and colourful vibes. Yummy food I like pizza yummy yummy 😛😛"</p>
+                <div class="reviewer">
+                    <div class="reviewer-name">Mona Saxena</div>
+                    <div class="reviewer-stars">★★★★★</div>
+                </div>
+            </div>
+            
+            <div class="review-card" data-aos>
+                <i class="fas fa-quote-left"></i>
+                <p class="review-content">"It is a very nice cafe, the food is also very good, it is very relaxing. Atmosphere is noisy sometimes but food makes up for it!"</p>
+                <div class="reviewer">
+                    <div class="reviewer-name">Sunita Dubey</div>
+                    <div class="reviewer-stars">★★★★☆</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">HIGH BROS CAFE</div>
+                <p style="margin-top:20px;">The ultimate hangout spot in Dholpur. Bringing you the perfect blend of taste and atmosphere.</p>
+                <div style="font-size: 1.5rem; display: flex; gap: 20px;">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Visit Us</h4>
+                <p>MVW7+4FR, Bari Rd,<br>near R.H.B. Yojna, Dholpur,<br>Rajasthan 328001</p>
+                <p><i class="fas fa-phone"></i> +91 83021 22448</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <p>Monday - Sunday</p>
+                <p>10:00 AM - 10:00 PM</p>
+                <p style="color: var(--primary); font-weight: 600;">Open Today until 10 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            &copy; 2024 High Bros Cafe. All Rights Reserved. Created for the Culture.
+        </div>
+    </footer>
+
+    <!-- Full Menu Modal -->
+    <div id="menu-modal" class="modal">
+        <span class="close-modal" onclick="closeMenuModal()">&times;</span>
+        <div class="modal-content">
+            <h2 style="text-align:center; font-size:3rem; margin-bottom:40px; color:var(--primary);">Explore Our Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" onclick="renderMenu('Pizza')">Pizza</button>
+                <button class="tab-btn" onclick="renderMenu('Burger')">Burger</button>
+                <button class="tab-btn" onclick="renderMenu('Pasta')">Pasta</button>
+                <button class="tab-btn" onclick="renderMenu('Indian Cuisine')">Indian Cuisine</button>
+                <button class="tab-btn" onclick="renderMenu('Noodles')">Noodles</button>
+                <button class="tab-btn" onclick="renderMenu('Fries')">Fries</button>
+                <button class="tab-btn" onclick="renderMenu('Sandwiches')">Sandwiches</button>
+                <button class="tab-btn" onclick="renderMenu('Cold Beverage')">Cold Beverage</button>
+                <button class="tab-btn" onclick="renderMenu('Hot Beverages')">Hot Beverages</button>
+                <button class="tab-btn" onclick="renderMenu('Dessert')">Dessert</button>
+            </div>
+            <div class="full-menu-list">
+                <!-- Items will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Food Preview Overlay -->
+    <div id="food-preview-overlay" class="food-preview-overlay" onclick="closeFoodPreview()">
+        <div class="food-preview-card" onclick="event.stopPropagation()">
+            <img id="preview-img" src="" alt="Food Preview">
+            <h3 id="preview-title" style="font-size: 2rem; color: var(--primary); margin-bottom: 10px;">Item Name</h3>
+            <p style="color: var(--text-muted);">Freshly prepared at High Bros Cafe</p>
+            <button class="btn-primary" style="margin-top: 20px;" onclick="closeFoodPreview()">Close Preview</button>
+        </div>
+    </div>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+</body>
+</html>
